@@ -4,13 +4,13 @@
     {
       "stage": "base",
       "checks": 5,
-      "suite_tests": 5,
+      "suite_tests": 9,
       "failed": []
     },
     {
       "stage": "head",
       "checks": 5,
-      "suite_tests": 5,
+      "suite_tests": 9,
       "failed": [
         "shipping_fee(50)"
       ]
@@ -20,8 +20,9 @@
     {
       "change": "Line 11: change > to >=",
       "checks": 5,
-      "suite_tests": 5,
-      "failed": []
+      "suite_tests": 9,
+      "failed": [],
+      "probe_mismatches": []
     }
   ],
   "model_calls": 0,
@@ -67,9 +68,215 @@
       }
     ]
   },
+  "behavior_check": {
+    "probes": [
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 49,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 50,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 51,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 10,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 100,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 48,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 9,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 99,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 52,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 11,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 101,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 47,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 8,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 98,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 53,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 12,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 102,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 0,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 1,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 2,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 3,
+            "wrapper": null
+          }
+        ]
+      },
+      {
+        "function": "shipping_fee",
+        "args": [
+          {
+            "value": 4,
+            "wrapper": null
+          }
+        ]
+      }
+    ],
+    "repeatable": 22,
+    "head_mismatches": [
+      1
+    ]
+  },
   "patch": "--- a/demo/shipping.py\n+++ b/demo/shipping.py\n@@ -8,4 +8,4 @@\n     >>> shipping_fee(100)\n     0\n     \"\"\"\n-    return 0 if subtotal > 50 else 5\n+    return 0 if subtotal >= 50 else 5\n",
   "reason": "Failing head and passing candidate reproduced in separate containers",
-  "seconds": 3.451,
-  "base": "4b480e2c64ba6417e2c3956544e692668f4d1ec0",
-  "head": "4f6ac1e3eaf9189f024bd17225ef46236384dd5d"
+  "seconds": 7.224,
+  "base": "30cfca56cf94a5dd97a937398442cae2c4a19a70",
+  "head": "dbbffece67cd7d2e6e3dff23fc936e3efb73d8d1"
 }

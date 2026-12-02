@@ -6,14 +6,14 @@ A GitHub pull-request reviewer for small Python logic regressions. It generates 
 
 ## Follow one order through the review
 
-The sample shipping policy charges $5 below $50 and offers free delivery starting at $50. Changing `>=` to `>` still passes the original small-order and large-order tests. Proofline generates orders worth $49, $50 and $51 from the policy in `proofline.json`. Only the $50 order exposes the regression. On draft PR #1, all five existing tests passed on the proposed change. The new $50 check failed. Restoring the inclusive comparison passed all five generated checks and all five existing tests in a fresh container. [Generated unittest](demo/evidence/test_regression.py) · [Run receipt](demo/evidence/review.json)
+The sample shipping policy charges $5 below $50 and offers free delivery starting at $50. Changing `>=` to `>` still passes the original small-order and large-order tests. Proofline generates orders worth $49, $50 and $51 from the policy in `proofline.json`. Only the $50 order exposes the regression. On draft PR #1, all nine existing tests passed on the proposed change. The new $50 check failed. Restoring the inclusive comparison passed all five generated checks and all nine existing tests. The reviewer then compared 22 repeatable inputs. The proposed revision disagreed at $50, and the suggested patch matched on all 22. [Generated unittest](demo/evidence/test_regression.py) · [Run receipt](demo/evidence/review.json)
 
 To replay the exact demo with Docker, run these commands from a clone of the repository. The last command writes the generated unittest, JSON receipt and Markdown review to the evidence directory.
 
 ```sh
 git fetch origin refs/pull/1/head
 docker pull python:3.14-slim
-python -m agent.cli --base 4b480e2c64ba6417e2c3956544e692668f4d1ec0 --head 4f6ac1e3eaf9189f024bd17225ef46236384dd5d --out evidence
+python -m agent.cli --base 30cfca56cf94a5dd97a937398442cae2c4a19a70 --head dbbffece67cd7d2e6e3dff23fc936e3efb73d8d1 --out evidence
 ```
 
 ## Review loop
