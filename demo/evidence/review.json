@@ -1,0 +1,75 @@
+{
+  "state": "verified",
+  "stages": [
+    {
+      "stage": "base",
+      "checks": 5,
+      "suite_tests": 5,
+      "failed": []
+    },
+    {
+      "stage": "head",
+      "checks": 5,
+      "suite_tests": 5,
+      "failed": [
+        "shipping_fee(50)"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "change": "Line 11: change > to >=",
+      "checks": 5,
+      "suite_tests": 5,
+      "failed": []
+    }
+  ],
+  "model_calls": 0,
+  "module": "demo/shipping.py",
+  "api_cost_usd": 0,
+  "generated_tests": {
+    "module": "demo/shipping.py",
+    "suite": "tests",
+    "groups": [
+      [
+        {
+          "source": "shipping_fee(10)\n",
+          "want": "5\n",
+          "exc_msg": null,
+          "options": {}
+        },
+        {
+          "source": "shipping_fee(100)\n",
+          "want": "0\n",
+          "exc_msg": null,
+          "options": {}
+        }
+      ]
+    ],
+    "cases": [
+      {
+        "id": "shipping_fee(49)",
+        "function": "shipping_fee",
+        "input": 49,
+        "expected": 5
+      },
+      {
+        "id": "shipping_fee(50)",
+        "function": "shipping_fee",
+        "input": 50,
+        "expected": 0
+      },
+      {
+        "id": "shipping_fee(51)",
+        "function": "shipping_fee",
+        "input": 51,
+        "expected": 0
+      }
+    ]
+  },
+  "patch": "--- a/demo/shipping.py\n+++ b/demo/shipping.py\n@@ -8,4 +8,4 @@\n     >>> shipping_fee(100)\n     0\n     \"\"\"\n-    return 0 if subtotal > 50 else 5\n+    return 0 if subtotal >= 50 else 5\n",
+  "reason": "Failing head and passing candidate reproduced in separate containers",
+  "seconds": 3.451,
+  "base": "4b480e2c64ba6417e2c3956544e692668f4d1ec0",
+  "head": "4f6ac1e3eaf9189f024bd17225ef46236384dd5d"
+}
