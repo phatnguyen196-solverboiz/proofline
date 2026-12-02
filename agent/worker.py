@@ -5,12 +5,14 @@ import importlib.util
 import io
 import json
 import os
+import random
 from pathlib import Path
 import sys
 import unittest
 
 
 def run():
+    random.seed(412)
     plan = json.loads(Path("/plan/tests.json").read_text())
     sys.path.insert(0, "/src")
     path = Path("/src") / plan["module"]

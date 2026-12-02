@@ -11,7 +11,8 @@ import time
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from agent.engine import review
+from agent.engine import review, sandbox, passed, proposals, changed_lines
+from tools.holdout import challenges
 
 
 def fetch(sha,path):
@@ -35,6 +36,17 @@ def replay(case):
         # The fixed version supplies both the behavioral oracle and the diff location.
         # Candidate generation never receives its replacement text.
         result=review(root/"base",root/"head",{"module":case["path"]})
+        extra=challenges(case["pr"])
+        if extra and result["state"]=="verified":
+            plan={"module":case["path"],"suite":None,"cases":[],"groups":[extra]}
+            clean=(root/"base"/case["path"]).read_text(encoding="utf-8")
+            buggy=root/"head"/case["path"]
+            broken=buggy.read_text(encoding="utf-8")
+            source=next(src for src,label in proposals(broken,changed_lines(clean,broken)) if label==result["attempts"][-1]["change"])
+            fixed=sandbox(root/"base",plan)
+            buggy.write_text(source,encoding="utf-8")
+            candidate=sandbox(root/"head",plan)
+            result["holdout"]={"upstream":fixed,"candidate":candidate,"passed":passed(fixed) and passed(candidate)}
     return {"pr":case["pr"],"url":case["url"],**result}
 
 
@@ -51,6 +63,8 @@ def main():
     summary={"total":len(results),"reproduced":reproduced,"test_verified_suggestions":len(verified),
              "abstained":len(results)-len(verified),"mean_review_seconds":round(statistics.mean(r["seconds"] for r in results),2),
              "model_api_usd_per_review":0,"human_adjudicated_precision":None}
+    summary["challenged_suggestions"]=sum("holdout" in r for r in verified)
+    summary["passed_additional_challenges"]=sum(r.get("holdout",{}).get("passed",False) for r in verified)
     (args.out/"results.json").write_text(json.dumps({"summary":summary,"reviews":results},indent=2),encoding="utf-8")
     print(json.dumps(summary,indent=2))
 
