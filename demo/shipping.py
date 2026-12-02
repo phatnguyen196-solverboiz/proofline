@@ -8,4 +8,4 @@ def shipping_fee(subtotal):
     >>> shipping_fee(100)
     0
     """
-    return 0 if subtotal >= 50 else 5
+    return 0 if subtotal > 50 else 5
