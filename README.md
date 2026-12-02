@@ -21,10 +21,18 @@ python -m agent.cli --base 4b480e2c64ba6417e2c3956544e692668f4d1ec0 --head 4f6ac
 1. **Read the change.** Read immutable Git trees with `git cat-file`. The reviewed module and test directory come from the base revision's configuration. Only bounded regular Python and data files enter the sandbox.
 2. **Generate tests.** Turn trusted docstring examples into executable doctests. Generate lower, exact and upper boundary probes from declarative integer thresholds.
 3. **Reproduce.** Run the same plan and the repository's configured unittest suite on the base and then on the proposed head. A failing baseline, an unavailable dependency, or a timeout yields an abstention.
-4. **Propose.** Enumerate single-token comparison and arithmetic edits on changed lines. The default planner is deterministic and uses zero model tokens. An optional model orders these candidates before testing.
-5. **Verify.** Try at most four candidates in fresh containers. Require a nonempty passing generated suite and a passing existing suite with at least the baseline test count. The bot posts a suggested diff only for a verified same-repository PR. Forks receive a read-only workflow report and artifact.
+4. **Propose.** Enumerate comparison and arithmetic edits on changed lines. When two ordered branches handle strictly smaller and strictly larger keys, also try an inclusive fallback for equal keys. The default planner is deterministic and uses zero model tokens. An optional model orders these candidates before testing.
+5. **Verify.** Try at most four candidates in fresh containers. Require a nonempty passing generated suite and a passing existing suite with at least the baseline test count. A candidate that passes these tests must also pass the behavioral comparison below. The bot posts a suggested diff only for a verified same-repository PR. Forks receive a read-only workflow report and artifact.
 
 The report is evidence for the tested inputs. Changed specifications, multi-file repairs, dependencies outside the image, and bugs that the trusted examples do not exercise can all lead to missed findings. A passing patch still needs human review.
+
+## How a test-passing patch can be rejected
+
+Proofline derives up to 64 additional function calls from trusted doctest inputs and configured thresholds. Examples include neighboring integers, empty or repeated sequences, reordered inputs and different argument lengths. A module declaring a less-than-only protocol can also receive distinct objects with equal keys.
+
+The base revision runs twice in fresh containers. Its observations must repeat, at least four inputs must produce supported results, and at least one must distinguish the proposed revision from the base. For each eligible input, the candidate must match the base on result type, value and mutations to list arguments. The review receipt records the probe arguments and the indices of mismatches. Errors, timeouts and insufficient evidence withhold the suggestion.
+
+This comparison assumes the base behavior should be preserved for the generated inputs. It can suppress intentional behavior changes. The observation format covers simple values, bounded sequences and iterators. Stateful applications, external dependencies and other return types need separate tests.
 
 ## Run locally
 
@@ -42,25 +50,24 @@ For optional model-assisted ordering, configure `OPENAI_API_KEY` and `PROOFLINE_
 
 ## Historical evaluation
 
-| Observation | Measured result |
-| --- | ---: |
-| Historical fixes replayed | 30 |
-| Older versions with a reproduced test failure | 21/30 |
-| Candidate patches passing the initial suite | 3/30 |
-| Candidates passing additional challenges | **0/3** |
-| Reviews ending without a patch suggestion | 27/30 |
-| Mean review time, excluding snapshot downloads and additional challenges | 2.02 seconds |
-| Model API cost per review with the offline planner | $0 |
+| Same 30 revisions | Original reviewer | With behavioral checks |
+| --- | ---: | ---: |
+| Historical regressions reproduced | 21/30 | 21/30 |
+| Patch suggestions issued | 3 | 1 |
+| Issued suggestions passing the additional evaluation | 0/3 | 1/1 |
+| Reviews ending without a suggestion | 27 | 29 |
+| Mean review time, excluding downloads and post-selection evaluation | 2.02 s | 3.08 s |
+| Model API cost per review | $0 | $0 |
 
-All three proposed patches passed the examples used to select them. Additional tests exposed a failure in every candidate. The upstream fixes passed the same additional checks. These checks were written after candidate selection and cover EMA window sizes, repeated sort keys and objects that implement only less-than comparisons. A count below is the number of executed checks, including setup statements.
+| Previously failing case | What happened in the new review |
+| --- | --- |
+| [Moving average #15492](https://github.com/TheAlgorithms/Python/pull/15492) | The candidate still passed the examples. It disagreed with the base on 9 of 29 repeatable inputs. The reviewer withheld it. |
+| [Tree sort #15381](https://github.com/TheAlgorithms/Python/pull/15381) | An inclusive fallback retained equal keys using the existing less-than comparison. The new patch matched all 50 repeatable inputs and passed all 390 post-selection checks, including setup statements. |
+| [Flash sort #15380](https://github.com/TheAlgorithms/Python/pull/15380) | One of 47 repeatable inputs exposed the bad loop-boundary change. The reviewer withheld it. |
 
-| Historical PR | Additional checks | Merged upstream code | Candidate patch |
-| --- | ---: | --- | --- |
-| [Moving average #15492](https://github.com/TheAlgorithms/Python/pull/15492) | 5 | Passed | Failed |
-| [Tree sort #15381](https://github.com/TheAlgorithms/Python/pull/15381) | 390 | Passed | Failed |
-| [Flash sort #15380](https://github.com/TheAlgorithms/Python/pull/15380) | 388 | Passed | Failed |
+The original failures informed this revision. Both versions use the same 30 modules and the same evaluation checks for these three cases. Only one new suggestion reached the post-selection evaluation. A larger, previously unseen set would be needed to estimate general repair precision. The shipping demo is separate from the benchmark.
 
-The reviewer demonstrated regression detection on this sample. General repair accuracy remains unestablished. The shipping demo is separate from the historical evaluation. [Per-PR receipts](benchmark/measured-results.json) · [GitHub Actions run](https://github.com/phatnguyen196-solverboiz/proofline/actions/runs/46840802913) · [Additional test definitions](tools/holdout.py)
+[Original per-PR receipts](benchmark/measured-results.json) · [New per-PR receipts and probe inputs](benchmark/behavior-results.json) · [Measured GitHub Actions run](https://github.com/phatnguyen196-solverboiz/proofline/actions/runs/46845145566) · [Post-selection checks](tools/holdout.py)
 
 [30 pinned upstream bug fixes](benchmark/manifest.json) from TheAlgorithms/Python form a retrospective single-module replay. For each merged fix, the harness downloads the fixed module and its first-parent version. It treats the fixed version as the passing base and the older version as the suspected regression. Fixed-version doctests supply the oracle. Candidate generation uses the diff to locate changed lines and only sees the buggy source when constructing replacements.
 
