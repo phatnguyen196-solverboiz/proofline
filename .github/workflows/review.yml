@@ -34,7 +34,8 @@ jobs:
         run: |
           python -m agent.cli --base "$BASE_SHA" --head "$HEAD_SHA" --out evidence
           cat evidence/review.md >> "$GITHUB_STEP_SUMMARY"
-          echo "verified=$(jq -r '.state == \"verified\"' evidence/review.json)" >> "$GITHUB_OUTPUT"
+          verified=$(jq -r '.state == "verified"' evidence/review.json)
+          echo "verified=$verified" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
           name: review-evidence

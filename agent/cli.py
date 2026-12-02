@@ -10,6 +10,7 @@ import tempfile
 import urllib.request
 
 from .engine import review
+from tools.standalone import export
 
 
 def git(*args):
@@ -85,6 +86,8 @@ def main():
     args.out.mkdir(parents=True,exist_ok=True)
     (args.out/"review.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     (args.out/"review.md").write_text(markdown(report),encoding="utf-8")
+    if "generated_tests" in report:
+        (args.out/"test_regression.py").write_text(export(report["generated_tests"]), encoding="utf-8")
     print(report["state"]+": "+report["reason"])
 
 
