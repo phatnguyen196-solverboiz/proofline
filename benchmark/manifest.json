@@ -1,0 +1,242 @@
+[
+  {
+    "pr": 15492,
+    "title": "fix: handle exponential_moving_average window_size = 1",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15492",
+    "fixed": "32e2d504be1377957a4b6daf4cabe6a29c28489a",
+    "buggy": "f465ad780670dffc467c5fd5363f9fecc9dd172c",
+    "path": "financial/exponential_moving_average.py"
+  },
+  {
+    "pr": 15485,
+    "title": "Fix maximum Fenwick tree range values after updates",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15485",
+    "fixed": "875082adbcc8a197fe98e948df57194ee8a78e6d",
+    "buggy": "0465a5f6e47a1b6e743e4ef61283bb2159d5c892",
+    "path": "data_structures/binary_tree/maximum_fenwick_tree.py"
+  },
+  {
+    "pr": 15483,
+    "title": "Fix consumed character tracking in Jaro-Winkler matching",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15483",
+    "fixed": "ef2ecc4d34d17ce6249ba5d3f3c17822dfd7bd50",
+    "buggy": "875082adbcc8a197fe98e948df57194ee8a78e6d",
+    "path": "strings/jaro_winkler.py"
+  },
+  {
+    "pr": 15435,
+    "title": "Fix introsort heap fallback ignoring range boundaries",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15435",
+    "fixed": "a7a298e4175e38aed996fbc97d34548816d3ba90",
+    "buggy": "78e489f5dda5c68ce76c873af12a98c259661a3a",
+    "path": "sorts/intro_sort.py"
+  },
+  {
+    "pr": 15381,
+    "title": "Fix tree_sort dropping duplicate values",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15381",
+    "fixed": "7dbc8a19dac1abb32c1de96a3a6746ad4b14ab2c",
+    "buggy": "1fe2539db4bd4147d3d37acdc7e9a988415c4ff4",
+    "path": "sorts/tree_sort.py"
+  },
+  {
+    "pr": 15362,
+    "title": "Fix exponential search for empty collections",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15362",
+    "fixed": "00fab97a291d41f5ceab356eec7886cd131917a1",
+    "buggy": "eb06d0d81b91c1fb1202955058834cccefacaaef",
+    "path": "searches/exponential_search.py"
+  },
+  {
+    "pr": 15277,
+    "title": "fix: validate binary_and inputs",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15277",
+    "fixed": "2b6f77bcf8cbd2c3e8e46f1790614c6633127fb7",
+    "buggy": "7315108cf3a1680bbcc2aaf669718ac3b994dbc5",
+    "path": "bit_manipulation/binary_and_operator.py"
+  },
+  {
+    "pr": 14089,
+    "title": "fix: add type hints to maths/primelib.py and fix integer division",
+    "url": "https://github.com/TheAlgorithms/Python/pull/14089",
+    "fixed": "157c73dd03199b75b2cc2155bd2e59debcef49bc",
+    "buggy": "a3309ef0dded6e59a049c2128c1f95e5f1816a93",
+    "path": "maths/primelib.py"
+  },
+  {
+    "pr": 15382,
+    "title": "Fix stalin_sort raising IndexError on an empty list",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15382",
+    "fixed": "5386e4900b83a7f26a46507f20a46b6c9bf25f77",
+    "buggy": "4d9d79f797d1f8eb97d31d4a6813e829cfa693d2",
+    "path": "sorts/stalin_sort.py"
+  },
+  {
+    "pr": 15272,
+    "title": "fix: return the sum of squared errors",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15272",
+    "fixed": "b6224ec5ed495e699c828b8ee5f248226e792da7",
+    "buggy": "742f93919150d9b741d8fc42d496a7a688af8336",
+    "path": "machine_learning/linear_regression.py"
+  },
+  {
+    "pr": 15063,
+    "title": "fix:bucket count type",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15063",
+    "fixed": "aa38af81c970e3d6bb6c70acee70f734e613872b",
+    "buggy": "7b5e704d9f2398ba707824e5b2662f1472ef659d",
+    "path": "sorts/bucket_sort.py"
+  },
+  {
+    "pr": 15380,
+    "title": "Fix flash_sort permutation phase raising IndexError on repeated values",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15380",
+    "fixed": "b1cf50513105704129b5fae240281034b658047b",
+    "buggy": "6748dc3325307113650e007ba5d42e76e5fd1652",
+    "path": "sorts/flash_sort.py"
+  },
+  {
+    "pr": 15371,
+    "title": "Fix negative indexing bug and improve readability in wiggle_sort",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15371",
+    "fixed": "b0e607a1b27c480cbb694be63282ab765811a490",
+    "buggy": "e7015a7ca13e20e6313862555ce4be0d2ebf24ec",
+    "path": "sorts/wiggle_sort.py"
+  },
+  {
+    "pr": 15228,
+    "title": "fix(sorts): validate bucket count in bucket_sort",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15228",
+    "fixed": "94433b2d10717eb87e46af947f89024514998739",
+    "buggy": "beca49787a889fa69410036db9fbd5a89fa217f0",
+    "path": "sorts/bucket_sort.py"
+  },
+  {
+    "pr": 15333,
+    "title": "Fix out-of-range recursion in interpolation_search_by_recursion",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15333",
+    "fixed": "eb06d0d81b91c1fb1202955058834cccefacaaef",
+    "buggy": "9cf9ad21d2b56bf14e0b2f786e3fe8434b6d7ded",
+    "path": "searches/interpolation_search.py"
+  },
+  {
+    "pr": 15302,
+    "title": "fix(strings): avoid counting false matches in z-function search",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15302",
+    "fixed": "d0370dba57d0d7ec8db05b6a9baa4cff8bf33047",
+    "buggy": "db01fc3f26d2e5a6283dd1e6808a1ec93081c0c2",
+    "path": "strings/z_function.py"
+  },
+  {
+    "pr": 15384,
+    "title": "Fix exponential_search recursing forever when the item is below the first element",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15384",
+    "fixed": "d81528a928048ffe34fe3553b96645991bd5d1fa",
+    "buggy": "de56f294c8658112d7782b9ccd675dd0e12eb49f",
+    "path": "searches/exponential_search.py"
+  },
+  {
+    "pr": 13690,
+    "title": "Fix ellipse perimeter calculation",
+    "url": "https://github.com/TheAlgorithms/Python/pull/13690",
+    "fixed": "6421e9cb73887a00c099115ef32e29667ec500a4",
+    "buggy": "01f73f8066410ab5e2dd3b4c240288621b13e409",
+    "path": "geometry/geometry.py"
+  },
+  {
+    "pr": 15363,
+    "title": "fix(matrix): make is_safe() return bool and prove count_islands' improper results",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15363",
+    "fixed": "0c7f1f244959acc539ffea109fe7478ae569d3b5",
+    "buggy": "c7f8322f892e9f21350455335074beff557e0c9a",
+    "path": "matrix/count_islands_in_matrix.py"
+  },
+  {
+    "pr": 15044,
+    "title": "fix: pivot on zero diagonal in points_to_polynomial",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15044",
+    "fixed": "4419a027efe8fe5d193d9322631228a101362e63",
+    "buggy": "7a924bb5fc2d80b673962712876117af2cff04cb",
+    "path": "linear_algebra/src/polynom_for_points.py"
+  },
+  {
+    "pr": 15070,
+    "title": "fix: sub-interval midpoint formula in ternary search",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15070",
+    "fixed": "acd4b34b0e2196338f4cdb187f34cbb6a38cc3cc",
+    "buggy": "f5988cc09713315817df6a7e327e258013a94440",
+    "path": "searches/ternary_search.py"
+  },
+  {
+    "pr": 14742,
+    "title": "Fix num_digits_fast for powers of ten",
+    "url": "https://github.com/TheAlgorithms/Python/pull/14742",
+    "fixed": "140d410b3962360ad45d338d5fd48191147ceb86",
+    "buggy": "c608b68be98a72f94a4895fbcc241ac86b40e8d7",
+    "path": "maths/number_of_digits.py"
+  },
+  {
+    "pr": 14821,
+    "title": "fix(matrix): use adjoint for 3x3 inverse",
+    "url": "https://github.com/TheAlgorithms/Python/pull/14821",
+    "fixed": "3b5d7a63dc9345a5369dfcde4fa69151cee75503",
+    "buggy": "4419a027efe8fe5d193d9322631228a101362e63",
+    "path": "matrix/inverse_of_matrix.py"
+  },
+  {
+    "pr": 14845,
+    "title": "Fix ZeroDivisionError on zero operands in least_common_multiple",
+    "url": "https://github.com/TheAlgorithms/Python/pull/14845",
+    "fixed": "4aca14b650a238e4906c3d753b075cc324774e67",
+    "buggy": "d9027b034699aa60f3e89e1344211b686274af27",
+    "path": "maths/least_common_multiple.py"
+  },
+  {
+    "pr": 14685,
+    "title": "fix(split): support multi-character separators",
+    "url": "https://github.com/TheAlgorithms/Python/pull/14685",
+    "fixed": "927c7d3f201ecaeb428ce6846ec0c75533aa3450",
+    "buggy": "5ce67332fc277fb05a80314c4391f98820b3ea42",
+    "path": "strings/split.py"
+  },
+  {
+    "pr": 15003,
+    "title": "fix(sorts): prevent comb_sort from returning an unsorted list",
+    "url": "https://github.com/TheAlgorithms/Python/pull/15003",
+    "fixed": "ae1f561fa83548117d277a58701bfceff80fb06d",
+    "buggy": "559f5b2223811130854e597fbd725c1e835ff7f6",
+    "path": "sorts/comb_sort.py"
+  },
+  {
+    "pr": 14807,
+    "title": "fix: handle empty input in jump_search",
+    "url": "https://github.com/TheAlgorithms/Python/pull/14807",
+    "fixed": "13f71409f675eec1c59aef6ff2bac9d3b2a74617",
+    "buggy": "481dd54e975c4a3c2eb37465fc40ad484c53ed85",
+    "path": "searches/jump_search.py"
+  },
+  {
+    "pr": 14805,
+    "title": "fix: handle empty input in tim_sort",
+    "url": "https://github.com/TheAlgorithms/Python/pull/14805",
+    "fixed": "6563afdde3e8d9cc576c5de5afd9e7011526275e",
+    "buggy": "4c3ba663a2c83e51b2bc70f326d05ed91560e495",
+    "path": "sorts/tim_sort.py"
+  },
+  {
+    "pr": 14876,
+    "title": "Fix binary_exponentiation: integer exponent and floor division, add doctest",
+    "url": "https://github.com/TheAlgorithms/Python/pull/14876",
+    "fixed": "6a2ca6840c1b3e844b2d7741117735aa6d1a64aa",
+    "buggy": "e278aed7899208ef4424ec587e364b3fdc676265",
+    "path": "maths/fermat_little_theorem.py"
+  },
+  {
+    "pr": 14768,
+    "title": "fix(maths): correct recursive call in sum_of_digits_recursion",
+    "url": "https://github.com/TheAlgorithms/Python/pull/14768",
+    "fixed": "026c307820ce3ba392c77e2fdbe2db0af966c5b6",
+    "buggy": "eb3776a01554a165b6404bebf456e3ca85b270be",
+    "path": "maths/sum_of_digits.py"
+  }
+]

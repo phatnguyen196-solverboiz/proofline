@@ -1,0 +1,60 @@
+name: Verify PR behavior
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+concurrency:
+  group: proofline-pr-${{ github.event.number }}
+  cancel-in-progress: true
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    outputs:
+      verified: ${{ steps.result.outputs.verified }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - name: Fetch the proposed commit as data
+        env:
+          PR_NUMBER: ${{ github.event.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          test "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA"
+      - run: docker pull python:3.14-slim
+      - id: result
+        name: Reproduce and verify
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          python -m agent.cli --base "$BASE_SHA" --head "$HEAD_SHA" --out evidence
+          cat evidence/review.md >> "$GITHUB_STEP_SUMMARY"
+          echo "verified=$(jq -r '.state == \"verified\"' evidence/review.json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: review-evidence
+          path: evidence/
+  comment:
+    if: needs.review.outputs.verified == 'true' && github.event.pull_request.head.repo.full_name == github.repository
+    needs: review
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: review-evidence
+      - name: Post verified evidence to the current PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          test "$(gh pr view "$PR" --repo "$REPO" --json headRefOid --jq .headRefOid)" = "$HEAD_SHA"
+          gh pr comment "$PR" --repo "$REPO" --body-file review.md --edit-last --create-if-none

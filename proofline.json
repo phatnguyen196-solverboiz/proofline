@@ -1,0 +1,13 @@
+{
+  "module": "demo/shipping.py",
+  "suite": "tests",
+  "rules": [
+    {
+      "function": "shipping_fee",
+      "threshold": 50,
+      "op": ">=",
+      "then": 0,
+      "otherwise": 5
+    }
+  ]
+}
