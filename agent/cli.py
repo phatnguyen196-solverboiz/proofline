@@ -61,6 +61,11 @@ def markdown(r):
     for row in r["stages"]+r["attempts"]:
         result = row.get("error") or ", ".join(row.get("failed",[])) or "pass"
         body.append(f"| {row.get('stage') or row['change']} | {row.get('checks',0)} | {row.get('suite_tests',0)} | {result} |")
+    if gate := r.get("behavior_check"):
+        body.extend(["", f"Additional behavior checks: {gate['repeatable']} repeatable base inputs; "
+                     f"{len(gate['head_mismatches'])} differ on the proposed revision."])
+        if r["state"]=="verified":
+            body.append("The suggested edit matched the base on all repeatable inputs.")
     if r["state"]=="verified":
         patch = r["patch"]
         fence = "\x60" * max(3,1+max((len(m) for m in re.findall(r"\x60+",patch)),default=0))

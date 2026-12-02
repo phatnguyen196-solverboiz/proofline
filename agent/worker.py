@@ -1,16 +1,19 @@
 """Runs exclusively inside the disposable container; its stdout is a small receipt."""
+
 import contextlib
 import doctest
 import importlib.util
 import io
 import json
 import os
+import random
 from pathlib import Path
 import sys
 import unittest
 
 
 def run():
+    random.seed(412)
     plan = json.loads(Path("/plan/tests.json").read_text())
     sys.path.insert(0, "/src")
     path = Path("/src") / plan["module"]
@@ -18,13 +21,25 @@ def run():
     module = importlib.util.module_from_spec(spec)
     sys.modules[spec.name] = module
     spec.loader.exec_module(module)
+    if "probes" in plan:
+        # This path is a separate read-only mount controlled by the reviewer.
+        helper_spec = importlib.util.spec_from_file_location(
+            "proofline_observer", "/observe.py"
+        )
+        observer = importlib.util.module_from_spec(helper_spec)
+        helper_spec.loader.exec_module(observer)
+        return {"observations": observer.observe(module, plan["probes"])}
     failed = []
     checks = 0
     # A fresh globals dictionary per docstring preserves multi-step examples.
     for group_index, group in enumerate(plan["groups"]):
-        runner = doctest.DocTestRunner(optionflags=doctest.ELLIPSIS | doctest.NORMALIZE_WHITESPACE)
+        runner = doctest.DocTestRunner(
+            optionflags=doctest.ELLIPSIS | doctest.NORMALIZE_WHITESPACE
+        )
         examples = [doctest.Example(**example) for example in group]
-        test = doctest.DocTest(examples, dict(vars(module)), "generated", str(path), 0, "")
+        test = doctest.DocTest(
+            examples, dict(vars(module)), "generated", str(path), 0, ""
+        )
         result = runner.run(test, out=lambda _: None)
         checks += result.attempted
         if result.failed:
@@ -50,7 +65,11 @@ def run():
 
 if __name__ == "__main__":
     try:
-        with open(os.devnull, "w") as sink, contextlib.redirect_stdout(sink), contextlib.redirect_stderr(sink):
+        with (
+            open(os.devnull, "w") as sink,
+            contextlib.redirect_stdout(sink),
+            contextlib.redirect_stderr(sink),
+        ):
             receipt = run()
     except BaseException as error:
         receipt = {"error": type(error).__name__}

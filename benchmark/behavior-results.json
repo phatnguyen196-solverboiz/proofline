@@ -1,0 +1,3279 @@
+{
+  "source_run": "https://github.com/phatnguyen196-solverboiz/proofline/actions/runs/46845145566",
+  "source_artifact": "historical-results/results.json",
+  "source_sha256": "a2b4137c8d832ebbb91fcfc621ea140b3f8fd87cb3ed59be8908f733ae67330d",
+  "summary": {
+    "total": 30,
+    "reproduced": 21,
+    "test_verified_suggestions": 1,
+    "abstained": 29,
+    "mean_review_seconds": 3.08,
+    "model_api_usd_per_review": 0,
+    "human_adjudicated_precision": null,
+    "challenged_suggestions": 1,
+    "passed_additional_challenges": 1,
+    "reviews_reaching_behavior_check": 3,
+    "candidates_failing_behavior_check": 2
+  },
+  "reviews": [
+    {
+      "pr": 15492,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15492",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 2,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 2,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 52: change <= to <",
+          "checks": 2,
+          "suite_tests": 0,
+          "failed": [],
+          "probe_mismatches": [
+            13,
+            15,
+            17,
+            19,
+            20,
+            22,
+            23,
+            24,
+            26
+          ]
+        },
+        {
+          "change": "Line 55: change + to -",
+          "checks": 2,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "financial/exponential_moving_average.py",
+      "api_cost_usd": 0,
+      "behavior_check": {
+        "probes": [
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2,
+                  5,
+                  3,
+                  8.2,
+                  6,
+                  9,
+                  10
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 3,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  10.1,
+                  20.02,
+                  30.003
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [],
+                "wrapper": "iter"
+              },
+              {
+                "value": 3,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [],
+                "wrapper": "iter"
+              },
+              {
+                "value": 1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 3,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  10.1
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2,
+                  5,
+                  2,
+                  5
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 3,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  10.1,
+                  20.02,
+                  10.1,
+                  20.02
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  10,
+                  9,
+                  6,
+                  8.2,
+                  3,
+                  5,
+                  2
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 3,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  30.003,
+                  20.02,
+                  10.1
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2,
+                  5,
+                  3,
+                  8.2,
+                  6,
+                  9,
+                  10,
+                  2,
+                  5
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 3,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  10.1,
+                  20.02,
+                  30.003,
+                  10.1,
+                  20.02
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  3,
+                  1,
+                  -2
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 3,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  3,
+                  1,
+                  -2
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2,
+                  4,
+                  0,
+                  3,
+                  0,
+                  -3,
+                  -3
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 3,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2,
+                  4,
+                  0,
+                  3,
+                  0,
+                  -3,
+                  -3
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  -1,
+                  -3,
+                  -2,
+                  2,
+                  1,
+                  0,
+                  1,
+                  4,
+                  -3,
+                  3,
+                  4,
+                  2,
+                  2
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 3,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  -1,
+                  -3,
+                  -2,
+                  2,
+                  1,
+                  0,
+                  1,
+                  4,
+                  -3,
+                  3,
+                  4,
+                  2,
+                  2
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  4,
+                  1,
+                  0,
+                  3,
+                  4,
+                  2,
+                  0,
+                  3,
+                  2,
+                  0,
+                  -2,
+                  2,
+                  -2,
+                  0,
+                  -2,
+                  -2,
+                  3,
+                  -3,
+                  2,
+                  0,
+                  -3,
+                  -1,
+                  -3,
+                  -2
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 3,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  4,
+                  1,
+                  0,
+                  3,
+                  4,
+                  2,
+                  0,
+                  3,
+                  2,
+                  0,
+                  -2,
+                  2,
+                  -2,
+                  0,
+                  -2,
+                  -2,
+                  3,
+                  -3,
+                  2,
+                  0,
+                  -3,
+                  -1,
+                  -3,
+                  -2
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2,
+                  5,
+                  3,
+                  8.2,
+                  6,
+                  9,
+                  10
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 2,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  10.1,
+                  20.02,
+                  30.003
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 0,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2,
+                  5,
+                  3,
+                  8.2,
+                  6,
+                  9,
+                  10
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 4,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  10.1,
+                  20.02,
+                  30.003
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 2,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2,
+                  5,
+                  3,
+                  8.2,
+                  6,
+                  9,
+                  10
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  10.1,
+                  20.02,
+                  30.003
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": -1,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2,
+                  5,
+                  3,
+                  8.2,
+                  6,
+                  9,
+                  10
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 5,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  10.1,
+                  20.02,
+                  30.003
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 3,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2,
+                  5,
+                  3,
+                  8.2,
+                  6,
+                  9,
+                  10
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 0,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  10.1,
+                  20.02,
+                  30.003
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 4,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  2,
+                  5,
+                  3,
+                  8.2,
+                  6,
+                  9,
+                  10
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 8,
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "exponential_moving_average",
+            "args": [
+              {
+                "value": [
+                  10.1,
+                  20.02,
+                  30.003
+                ],
+                "wrapper": "iter"
+              },
+              {
+                "value": 8,
+                "wrapper": null
+              }
+            ]
+          }
+        ],
+        "repeatable": 29,
+        "head_mismatches": [
+          1,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19,
+          24
+        ]
+      },
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 7.695
+    },
+    {
+      "pr": 15485,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15485",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 33,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 33,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 80: change + to -",
+          "checks": 33,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 81: change == to !=",
+          "checks": 33,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "data_structures/binary_tree/maximum_fenwick_tree.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 4.925
+    },
+    {
+      "pr": 15483,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15483",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 11,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 11,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 37: change + to -",
+          "checks": 11,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "strings/jaro_winkler.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 2.203
+    },
+    {
+      "pr": 15435,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15435",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 41,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 41,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "sorts/intro_sort.py",
+      "api_cost_usd": 0,
+      "reason": "No reproducible assertion failure",
+      "seconds": 1.586
+    },
+    {
+      "pr": 15381,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15381",
+      "state": "verified",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 39: include equal keys in fallback",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": [],
+          "probe_mismatches": []
+        }
+      ],
+      "model_calls": 0,
+      "module": "sorts/tree_sort.py",
+      "api_cost_usd": 0,
+      "behavior_check": {
+        "probes": [
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  1
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  1,
+                  2
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  5,
+                  2,
+                  7
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  5,
+                  -4,
+                  9,
+                  2,
+                  7
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  5,
+                  6,
+                  1,
+                  -1,
+                  4,
+                  37,
+                  2,
+                  7
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  "c",
+                  "a",
+                  "b"
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  2.5,
+                  -1,
+                  0.0
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  3,
+                  1,
+                  3,
+                  2,
+                  1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  2,
+                  2,
+                  2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  1,
+                  "a"
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  1,
+                  0,
+                  1,
+                  2
+                ],
+                "wrapper": "lt_only"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  "c"
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  5
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  "c",
+                  "a",
+                  "c",
+                  "a"
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  2.5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  1,
+                  "a",
+                  1,
+                  "a"
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  1,
+                  1
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  1,
+                  2,
+                  1,
+                  2
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  5,
+                  2,
+                  5,
+                  2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  5,
+                  -4,
+                  5,
+                  -4
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  5,
+                  6,
+                  5,
+                  6
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  "b",
+                  "a",
+                  "c"
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  2.5,
+                  -1,
+                  2.5,
+                  -1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  3,
+                  1,
+                  3,
+                  1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  2,
+                  2,
+                  2,
+                  2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  "a",
+                  1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  2,
+                  1
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  7,
+                  2,
+                  5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  7,
+                  2,
+                  9,
+                  -4,
+                  5
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  7,
+                  2,
+                  37,
+                  4,
+                  -1,
+                  1,
+                  6,
+                  5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  "c",
+                  "a",
+                  "b",
+                  "c",
+                  "a"
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  0.0,
+                  -1,
+                  2.5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  1,
+                  2,
+                  3,
+                  1,
+                  3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  5,
+                  2,
+                  7,
+                  5,
+                  2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  5,
+                  -4,
+                  9,
+                  2,
+                  7,
+                  5,
+                  -4
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  5,
+                  6,
+                  1,
+                  -1,
+                  4,
+                  37,
+                  2,
+                  7,
+                  5,
+                  6
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  2.5,
+                  -1,
+                  0.0,
+                  2.5,
+                  -1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  3,
+                  1,
+                  3,
+                  2,
+                  1,
+                  3,
+                  1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  3,
+                  1,
+                  -2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  3,
+                  1,
+                  -2
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  2,
+                  4,
+                  0,
+                  3,
+                  0,
+                  -3,
+                  -3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  2,
+                  4,
+                  0,
+                  3,
+                  0,
+                  -3,
+                  -3
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  -1,
+                  -3,
+                  -2,
+                  2,
+                  1,
+                  0,
+                  1,
+                  4,
+                  -3,
+                  3,
+                  4,
+                  2,
+                  2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  -1,
+                  -3,
+                  -2,
+                  2,
+                  1,
+                  0,
+                  1,
+                  4,
+                  -3,
+                  3,
+                  4,
+                  2,
+                  2
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  4,
+                  1,
+                  0,
+                  3,
+                  4,
+                  2,
+                  0,
+                  3,
+                  2,
+                  0,
+                  -2,
+                  2,
+                  -2,
+                  0,
+                  -2,
+                  -2,
+                  3,
+                  -3,
+                  2,
+                  0,
+                  -3,
+                  -1,
+                  -3,
+                  -2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "tree_sort",
+            "args": [
+              {
+                "value": [
+                  4,
+                  1,
+                  0,
+                  3,
+                  4,
+                  2,
+                  0,
+                  3,
+                  2,
+                  0,
+                  -2,
+                  2,
+                  -2,
+                  0,
+                  -2,
+                  -2,
+                  3,
+                  -3,
+                  2,
+                  0,
+                  -3,
+                  -1,
+                  -3,
+                  -2
+                ],
+                "wrapper": "tuple"
+              }
+            ]
+          }
+        ],
+        "repeatable": 50,
+        "head_mismatches": [
+          8,
+          9,
+          11,
+          17,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30,
+          36,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ]
+      },
+      "reason": "Failing head and passing candidate reproduced in separate containers",
+      "seconds": 6.781,
+      "holdout": {
+        "upstream": {
+          "checks": 390,
+          "suite_tests": 0,
+          "failed": []
+        },
+        "candidate": {
+          "checks": 390,
+          "suite_tests": 0,
+          "failed": []
+        },
+        "passed": true
+      }
+    },
+    {
+      "pr": 15362,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15362",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 8,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 8,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "searches/exponential_search.py",
+      "api_cost_usd": 0,
+      "reason": "No reproducible assertion failure",
+      "seconds": 1.535
+    },
+    {
+      "pr": 15277,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15277",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 10,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 10,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "bit_manipulation/binary_and_operator.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.385
+    },
+    {
+      "pr": 14089,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14089",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "error": "module_or_runner_error"
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "maths/primelib.py",
+      "api_cost_usd": 0,
+      "reason": "Baseline could not establish a passing contract",
+      "seconds": 0.871
+    },
+    {
+      "pr": 15382,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15382",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 10,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 10,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "sorts/stalin_sort.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.436
+    },
+    {
+      "pr": 15272,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15272",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "error": "module_or_runner_error"
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "machine_learning/linear_regression.py",
+      "api_cost_usd": 0,
+      "reason": "Baseline could not establish a passing contract",
+      "seconds": 0.669
+    },
+    {
+      "pr": 15063,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15063",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 27,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 27,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "sorts/bucket_sort.py",
+      "api_cost_usd": 0,
+      "reason": "No reproducible assertion failure",
+      "seconds": 1.385
+    },
+    {
+      "pr": 15380,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15380",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 14,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 14,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 105: change < to <=",
+          "checks": 14,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 105: change - to +",
+          "checks": 14,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 106: change >= to >",
+          "checks": 14,
+          "suite_tests": 0,
+          "failed": [],
+          "probe_mismatches": [
+            41
+          ]
+        },
+        {
+          "change": "Line 109: change - to +",
+          "checks": 14,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "sorts/flash_sort.py",
+      "api_cost_usd": 0,
+      "behavior_check": {
+        "probes": [
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  4,
+                  2,
+                  7,
+                  1,
+                  9,
+                  3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  3,
+                  3,
+                  3,
+                  3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  -1,
+                  -5,
+                  0,
+                  3,
+                  2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  1.5,
+                  2.3,
+                  0.1,
+                  3.7,
+                  1.2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  10,
+                  9,
+                  8,
+                  7,
+                  6,
+                  5,
+                  4,
+                  3,
+                  2,
+                  1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  42
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  2.5,
+                  1.1,
+                  3.3,
+                  2.5,
+                  1.1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  6,
+                  6,
+                  4,
+                  4,
+                  6
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  8,
+                  3,
+                  8,
+                  6,
+                  8
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  4
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  -1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  1.5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  10
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  2.5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  6
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  8
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  4,
+                  2,
+                  4,
+                  2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  5,
+                  5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  -1,
+                  -5,
+                  -1,
+                  -5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  1.5,
+                  2.3,
+                  1.5,
+                  2.3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  10,
+                  9,
+                  10,
+                  9
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  42,
+                  42
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  2.5,
+                  1.1,
+                  2.5,
+                  1.1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  6,
+                  6,
+                  6,
+                  6
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  8,
+                  3,
+                  8,
+                  3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  3,
+                  9,
+                  1,
+                  7,
+                  2,
+                  4
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  2,
+                  3,
+                  0,
+                  -5,
+                  -1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  1.2,
+                  3.7,
+                  0.1,
+                  2.3,
+                  1.5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  1.1,
+                  2.5,
+                  3.3,
+                  1.1,
+                  2.5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  6,
+                  4,
+                  4,
+                  6,
+                  6
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  8,
+                  6,
+                  8,
+                  3,
+                  8
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  4,
+                  2,
+                  7,
+                  1,
+                  9,
+                  3,
+                  4,
+                  2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  -1,
+                  -5,
+                  0,
+                  3,
+                  2,
+                  -1,
+                  -5
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  1.5,
+                  2.3,
+                  0.1,
+                  3.7,
+                  1.2,
+                  1.5,
+                  2.3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  10,
+                  9,
+                  8,
+                  7,
+                  6,
+                  5,
+                  4,
+                  3,
+                  2,
+                  1,
+                  10,
+                  9
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  2.5,
+                  1.1,
+                  3.3,
+                  2.5,
+                  1.1,
+                  2.5,
+                  1.1
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  6,
+                  6,
+                  4,
+                  4,
+                  6,
+                  6,
+                  6
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  8,
+                  3,
+                  8,
+                  6,
+                  8,
+                  8,
+                  3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  3,
+                  1,
+                  -2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  2,
+                  4,
+                  0,
+                  3,
+                  0,
+                  -3,
+                  -3
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  -1,
+                  -3,
+                  -2,
+                  2,
+                  1,
+                  0,
+                  1,
+                  4,
+                  -3,
+                  3,
+                  4,
+                  2,
+                  2
+                ],
+                "wrapper": null
+              }
+            ]
+          },
+          {
+            "function": "flash_sort",
+            "args": [
+              {
+                "value": [
+                  4,
+                  1,
+                  0,
+                  3,
+                  4,
+                  2,
+                  0,
+                  3,
+                  2,
+                  0,
+                  -2,
+                  2,
+                  -2,
+                  0,
+                  -2,
+                  -2,
+                  3,
+                  -3,
+                  2,
+                  0,
+                  -3,
+                  -1,
+                  -3,
+                  -2
+                ],
+                "wrapper": null
+              }
+            ]
+          }
+        ],
+        "repeatable": 47,
+        "head_mismatches": [
+          9,
+          10,
+          34,
+          41,
+          45,
+          46
+        ]
+      },
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 7.724
+    },
+    {
+      "pr": 15371,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15371",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 26: change == to !=",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 26: change == to !=",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 26: change - to +",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 26: change > to >=",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "sorts/wiggle_sort.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 4.407
+    },
+    {
+      "pr": 15228,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15228",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 26,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 26,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "sorts/bucket_sort.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.636
+    },
+    {
+      "pr": 15333,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15333",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 21,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 21,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 109: change == to !=",
+          "checks": 21,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "searches/interpolation_search.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 2.954
+    },
+    {
+      "pr": 15302,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15302",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 81: change >= to >",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "strings/z_function.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 2.853
+    },
+    {
+      "pr": 15384,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15384",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0",
+            "examples-1"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 20: change - to +",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0",
+            "examples-1"
+          ]
+        },
+        {
+          "change": "Line 43: change < to <=",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0",
+            "examples-1"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "searches/exponential_search.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 3.575
+    },
+    {
+      "pr": 13690,
+      "url": "https://github.com/TheAlgorithms/Python/pull/13690",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": [
+            "examples-11"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 128: change - to +",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": [
+            "examples-3",
+            "examples-11"
+          ]
+        },
+        {
+          "change": "Line 128: change + to -",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": [
+            "examples-3",
+            "examples-11"
+          ]
+        },
+        {
+          "change": "Line 129: change + to -",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": [
+            "examples-3",
+            "examples-11"
+          ]
+        },
+        {
+          "change": "Line 129: change + to -",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": [
+            "examples-11"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "geometry/geometry.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 4.369
+    },
+    {
+      "pr": 15363,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15363",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 26,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 26,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1",
+            "examples-3"
+          ]
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "matrix/count_islands_in_matrix.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.287
+    },
+    {
+      "pr": 15044,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15044",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 13,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 13,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "linear_algebra/src/polynom_for_points.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.391
+    },
+    {
+      "pr": 15070,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15070",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 36,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 36,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1",
+            "examples-2"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 93: change + to -",
+          "checks": 36,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1",
+            "examples-2"
+          ]
+        },
+        {
+          "change": "Line 93: change + to -",
+          "error": "timeout"
+        },
+        {
+          "change": "Line 94: change + to -",
+          "checks": 36,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1",
+            "examples-2"
+          ]
+        },
+        {
+          "change": "Line 94: change + to -",
+          "checks": 36,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1",
+            "examples-2"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "searches/ternary_search.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 15.367
+    },
+    {
+      "pr": 14742,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14742",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 20,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 20,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 62: change == to !=",
+          "checks": 20,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        },
+        {
+          "change": "Line 62: change + to -",
+          "checks": 20,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "maths/number_of_digits.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 2.869
+    },
+    {
+      "pr": 14821,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14821",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "error": "module_or_runner_error"
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "matrix/inverse_of_matrix.py",
+      "api_cost_usd": 0,
+      "reason": "Baseline could not establish a passing contract",
+      "seconds": 0.618
+    },
+    {
+      "pr": 14845,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14845",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "error": "module_or_runner_error"
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "maths/least_common_multiple.py",
+      "api_cost_usd": 0,
+      "reason": "Baseline could not establish a passing contract",
+      "seconds": 0.667
+    },
+    {
+      "pr": 14685,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14685",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 26: change == to !=",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 28: change + to -",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 29: change + to -",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 29: change == to !=",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "strings/split.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 4.555
+    },
+    {
+      "pr": 15003,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15003",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 41: change <= to <",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "model_calls": 0,
+      "module": "sorts/comb_sort.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 2.302
+    },
+    {
+      "pr": 14807,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14807",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 6,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 6,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "searches/jump_search.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.385
+    },
+    {
+      "pr": 14805,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14805",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 6,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 6,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "sorts/tim_sort.py",
+      "api_cost_usd": 0,
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.337
+    },
+    {
+      "pr": 14876,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14876",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 3,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 3,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "maths/fermat_little_theorem.py",
+      "api_cost_usd": 0,
+      "reason": "No reproducible assertion failure",
+      "seconds": 1.334
+    },
+    {
+      "pr": 14768,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14768",
+      "state": "abstained",
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "attempts": [],
+      "model_calls": 0,
+      "module": "maths/sum_of_digits.py",
+      "api_cost_usd": 0,
+      "reason": "No reproducible assertion failure",
+      "seconds": 1.284
+    }
+  ]
+}

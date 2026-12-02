@@ -1,0 +1,1026 @@
+{
+  "source_run": "https://github.com/phatnguyen196-solverboiz/proofline/actions/runs/46840802913",
+  "source_artifact": "historical-results/results.json",
+  "source_sha256": "842c132bfa669c8ef5ad7b2096ce5d769004953dfa849c1523918ae1161d9da9",
+  "summary": {
+    "total": 30,
+    "reproduced": 21,
+    "test_verified_suggestions": 3,
+    "abstained": 27,
+    "mean_review_seconds": 2.02,
+    "model_api_usd_per_review": 0,
+    "human_adjudicated_precision": null,
+    "challenged_suggestions": 3,
+    "passed_additional_challenges": 0
+  },
+  "reviews": [
+    {
+      "pr": 15492,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15492",
+      "module": "financial/exponential_moving_average.py",
+      "state": "verified",
+      "reason": "Failing head and passing candidate reproduced in separate containers",
+      "seconds": 2.403,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 2,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 2,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 52: change <= to <",
+          "checks": 2,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "holdout": {
+        "upstream": {
+          "checks": 5,
+          "suite_tests": 0,
+          "failed": []
+        },
+        "candidate": {
+          "checks": 5,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        "passed": false
+      }
+    },
+    {
+      "pr": 15485,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15485",
+      "module": "data_structures/binary_tree/maximum_fenwick_tree.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 2.919,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 33,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 33,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 80: change + to -",
+          "checks": 33,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 81: change == to !=",
+          "checks": 33,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ]
+    },
+    {
+      "pr": 15483,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15483",
+      "module": "strings/jaro_winkler.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.65,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 11,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 11,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 37: change + to -",
+          "checks": 11,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ]
+    },
+    {
+      "pr": 15435,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15435",
+      "module": "sorts/intro_sort.py",
+      "state": "abstained",
+      "reason": "No reproducible assertion failure",
+      "seconds": 1.085,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 41,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 41,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 15381,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15381",
+      "module": "sorts/tree_sort.py",
+      "state": "verified",
+      "reason": "Failing head and passing candidate reproduced in separate containers",
+      "seconds": 2.249,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 39: change > to >=",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "holdout": {
+        "upstream": {
+          "checks": 390,
+          "suite_tests": 0,
+          "failed": []
+        },
+        "candidate": {
+          "checks": 390,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        "passed": false
+      }
+    },
+    {
+      "pr": 15362,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15362",
+      "module": "searches/exponential_search.py",
+      "state": "abstained",
+      "reason": "No reproducible assertion failure",
+      "seconds": 1.082,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 8,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 8,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 15277,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15277",
+      "module": "bit_manipulation/binary_and_operator.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.083,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 10,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 10,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 14089,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14089",
+      "module": "maths/primelib.py",
+      "state": "abstained",
+      "reason": "Baseline could not establish a passing contract",
+      "seconds": 0.569,
+      "stages": [
+        {
+          "stage": "base",
+          "error": "module_or_runner_error"
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 15382,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15382",
+      "module": "sorts/stalin_sort.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.083,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 10,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 10,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 15272,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15272",
+      "module": "machine_learning/linear_regression.py",
+      "state": "abstained",
+      "reason": "Baseline could not establish a passing contract",
+      "seconds": 0.516,
+      "stages": [
+        {
+          "stage": "base",
+          "error": "module_or_runner_error"
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 15063,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15063",
+      "module": "sorts/bucket_sort.py",
+      "state": "abstained",
+      "reason": "No reproducible assertion failure",
+      "seconds": 1.033,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 27,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 27,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 15380,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15380",
+      "module": "sorts/flash_sort.py",
+      "state": "verified",
+      "reason": "Failing head and passing candidate reproduced in separate containers",
+      "seconds": 2.581,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 14,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 14,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 105: change < to <=",
+          "checks": 14,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 105: change - to +",
+          "checks": 14,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 106: change >= to >",
+          "checks": 14,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "holdout": {
+        "upstream": {
+          "checks": 388,
+          "suite_tests": 0,
+          "failed": []
+        },
+        "candidate": {
+          "checks": 388,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        "passed": false
+      }
+    },
+    {
+      "pr": 15371,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15371",
+      "module": "sorts/wiggle_sort.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 3.299,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 26: change == to !=",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 26: change == to !=",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 26: change - to +",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 26: change > to >=",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ]
+    },
+    {
+      "pr": 15228,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15228",
+      "module": "sorts/bucket_sort.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.084,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 26,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 26,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 15333,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15333",
+      "module": "searches/interpolation_search.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.8,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 21,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 21,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 109: change == to !=",
+          "checks": 21,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ]
+    },
+    {
+      "pr": 15302,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15302",
+      "module": "strings/z_function.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.653,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 81: change >= to >",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ]
+    },
+    {
+      "pr": 15384,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15384",
+      "module": "searches/exponential_search.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 2.667,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0",
+            "examples-1"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 20: change - to +",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0",
+            "examples-1"
+          ]
+        },
+        {
+          "change": "Line 43: change < to <=",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0",
+            "examples-1"
+          ]
+        }
+      ]
+    },
+    {
+      "pr": 13690,
+      "url": "https://github.com/TheAlgorithms/Python/pull/13690",
+      "module": "geometry/geometry.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 3.206,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": [
+            "examples-11"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 128: change - to +",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": [
+            "examples-3",
+            "examples-11"
+          ]
+        },
+        {
+          "change": "Line 128: change + to -",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": [
+            "examples-3",
+            "examples-11"
+          ]
+        },
+        {
+          "change": "Line 129: change + to -",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": [
+            "examples-3",
+            "examples-11"
+          ]
+        },
+        {
+          "change": "Line 129: change + to -",
+          "checks": 72,
+          "suite_tests": 0,
+          "failed": [
+            "examples-11"
+          ]
+        }
+      ]
+    },
+    {
+      "pr": 15363,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15363",
+      "module": "matrix/count_islands_in_matrix.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.083,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 26,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 26,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1",
+            "examples-3"
+          ]
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 15044,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15044",
+      "module": "linear_algebra/src/polynom_for_points.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.036,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 13,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 13,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 15070,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15070",
+      "module": "searches/ternary_search.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 14.647,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 36,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 36,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1",
+            "examples-2"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 93: change + to -",
+          "checks": 36,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1",
+            "examples-2"
+          ]
+        },
+        {
+          "change": "Line 93: change + to -",
+          "error": "timeout"
+        },
+        {
+          "change": "Line 94: change + to -",
+          "checks": 36,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1",
+            "examples-2"
+          ]
+        },
+        {
+          "change": "Line 94: change + to -",
+          "checks": 36,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1",
+            "examples-2"
+          ]
+        }
+      ]
+    },
+    {
+      "pr": 14742,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14742",
+      "module": "maths/number_of_digits.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 2.064,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 20,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 20,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 62: change == to !=",
+          "checks": 20,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        },
+        {
+          "change": "Line 62: change + to -",
+          "checks": 20,
+          "suite_tests": 0,
+          "failed": [
+            "examples-1"
+          ]
+        }
+      ]
+    },
+    {
+      "pr": 14821,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14821",
+      "module": "matrix/inverse_of_matrix.py",
+      "state": "abstained",
+      "reason": "Baseline could not establish a passing contract",
+      "seconds": 0.518,
+      "stages": [
+        {
+          "stage": "base",
+          "error": "module_or_runner_error"
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 14845,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14845",
+      "module": "maths/least_common_multiple.py",
+      "state": "abstained",
+      "reason": "Baseline could not establish a passing contract",
+      "seconds": 0.516,
+      "stages": [
+        {
+          "stage": "base",
+          "error": "module_or_runner_error"
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 14685,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14685",
+      "module": "strings/split.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 3.095,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 26: change == to !=",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 28: change + to -",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 29: change + to -",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        },
+        {
+          "change": "Line 29: change == to !=",
+          "checks": 7,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ]
+    },
+    {
+      "pr": 15003,
+      "url": "https://github.com/TheAlgorithms/Python/pull/15003",
+      "module": "sorts/comb_sort.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.548,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "change": "Line 41: change <= to <",
+          "checks": 4,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ]
+    },
+    {
+      "pr": 14807,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14807",
+      "module": "searches/jump_search.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.032,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 6,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 6,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 14805,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14805",
+      "module": "sorts/tim_sort.py",
+      "state": "abstained",
+      "reason": "No verified patch within the candidate budget",
+      "seconds": 1.083,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 6,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 6,
+          "suite_tests": 0,
+          "failed": [
+            "examples-0"
+          ]
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 14876,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14876",
+      "module": "maths/fermat_little_theorem.py",
+      "state": "abstained",
+      "reason": "No reproducible assertion failure",
+      "seconds": 1.033,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 3,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 3,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "pr": 14768,
+      "url": "https://github.com/TheAlgorithms/Python/pull/14768",
+      "module": "maths/sum_of_digits.py",
+      "state": "abstained",
+      "reason": "No reproducible assertion failure",
+      "seconds": 1.032,
+      "stages": [
+        {
+          "stage": "base",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": []
+        },
+        {
+          "stage": "head",
+          "checks": 12,
+          "suite_tests": 0,
+          "failed": []
+        }
+      ],
+      "attempts": []
+    }
+  ]
+}
